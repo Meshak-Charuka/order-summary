@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-image: url(images/pattern-background-mobile.svg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-color: hsl(225, 100%, 94%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.container {
+    width: 330px;
+    background-color: white;
+}
+
+.container,
+.container img {
+    border-top-left-radius: .4em;
+    border-top-right-radius: .4em;
+}
+
+.container {
+    border-bottom-left-radius: .4em;
+    border-bottom-right-radius: .4em;
+}
+
+.container .body {
+    text-align: center;
+
+}
+
+.container .body p.header {
+    font-weight: 500;
+    margin: 15px;
+}
+
+.container .body p.holder {
+    color: hsl(224, 23%, 55%);
+    margin: 15px;
+}
+
+.container .body .price-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: hsl(225, 100%, 98%);
+    margin: 15px;
+    border-radius: .4em;
+}
+
+.container .body .price-card .price-holder {
+    margin-left: -50px;
+    font-size: 16px;
+}
+
+.container .body .price-card img {
+    width: 40px;
+
+}
+
+.container .body .price-card .price-holder {
+    font-size: 13px;
+}
+
+.container .body .price-card .price-holder .price {
+    color: hsl(224, 23%, 55%);
+}
+
+.container .body .price-card .link {
+    color: blue;
+    font-size: 13px;
+
+}
+
+.container .body button {
+    padding: 9px;
+    width: 90%;
+    background-color: hsl(245, 75%, 52%);
+    color: white;
+    border: none;
+    outline: none;
+    border-radius: .3em;
+    margin: 15px;
+    cursor: pointer;
+}
+
+.container .body button:hover {
+    background-color: hsl(245, 83%, 68%);
+}
+
+.container .body p.Cancel_Order {
+    color: hsl(224, 23%, 55%);
+    text-decoration: none;
+    margin: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+    .container {
+        width: 530px;
+        background-color: white;
+    }
+
+}
+
+@media (min-width: 1025px) and (max-width: 1440px) {
+    body {
+        background-image: url(images/pattern-background-desktop.svg);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        background-color: hsl(225, 100%, 94%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+    }
+}
+
+@media (min-width: 1441px) {
+    body {
+        background-image: url(images/pattern-background-desktop.svg);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        background-color: hsl(225, 100%, 94%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+    }
+}
